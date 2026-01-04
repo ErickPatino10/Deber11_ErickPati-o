@@ -1,2 +1,2 @@
-# Deber11_ErickPati-o
+# Deber11_ErickPatiño
 Erick Patiño
